@@ -1,0 +1,37 @@
+name: Monitor Berbere
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Installa dipendenze
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+      - name: Esegui monitor
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python berbere_monitor.py
+      - name: Salva stato
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add stato_fasce.json
+          git diff --staged --quiet || (git commit -m "aggiorna stato" && git push)
