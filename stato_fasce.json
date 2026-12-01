@@ -13,9 +13,9 @@
   },
   "Firenze Manifattura Tabacchi|2026-12-01": {
     "pranzo": true,
-    "cena": true,
+    "cena": false,
     "ultimo_pranzo": "15:00",
-    "ultimo_cena": "23:30"
+    "ultimo_cena": null
   },
   "Roma Porta Pia|2026-12-01": {
     "pranzo": true,
