@@ -1,8 +1,8 @@
 {
   "Firenze San Frediano|2026-12-07": {
-    "pranzo": true,
+    "pranzo": false,
     "cena": true,
-    "ultimo_pranzo": "14:30",
+    "ultimo_pranzo": null,
     "ultimo_cena": "23:30"
   },
   "Firenze Benci (Santa Croce)|2026-12-07": {
@@ -18,9 +18,9 @@
     "ultimo_cena": "23:30"
   },
   "Roma Porta Pia|2026-12-07": {
-    "pranzo": true,
+    "pranzo": false,
     "cena": true,
-    "ultimo_pranzo": "14:30",
+    "ultimo_pranzo": null,
     "ultimo_cena": "23:30"
   },
   "Roma San Lorenzo|2026-12-07": {
