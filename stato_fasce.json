@@ -1,32 +1,32 @@
 {
-  "Firenze San Frediano|2026-12-10": {
-    "pranzo": false,
+  "Firenze San Frediano|2026-12-11": {
+    "pranzo": true,
     "cena": true,
-    "ultimo_pranzo": null,
+    "ultimo_pranzo": "14:30",
     "ultimo_cena": "23:30"
   },
-  "Firenze Benci (Santa Croce)|2026-12-10": {
-    "pranzo": false,
-    "cena": false,
-    "ultimo_pranzo": null,
-    "ultimo_cena": null
-  },
-  "Firenze Manifattura Tabacchi|2026-12-10": {
-    "pranzo": false,
+  "Firenze Benci (Santa Croce)|2026-12-11": {
+    "pranzo": true,
     "cena": true,
-    "ultimo_pranzo": null,
+    "ultimo_pranzo": "16:45",
+    "ultimo_cena": "23:00"
+  },
+  "Firenze Manifattura Tabacchi|2026-12-11": {
+    "pranzo": true,
+    "cena": true,
+    "ultimo_pranzo": "15:00",
     "ultimo_cena": "23:30"
   },
-  "Roma Porta Pia|2026-12-10": {
-    "pranzo": false,
+  "Roma Porta Pia|2026-12-11": {
+    "pranzo": true,
     "cena": true,
-    "ultimo_pranzo": null,
+    "ultimo_pranzo": "14:30",
     "ultimo_cena": "23:30"
   },
-  "Roma San Lorenzo|2026-12-10": {
-    "pranzo": false,
-    "cena": false,
-    "ultimo_pranzo": null,
-    "ultimo_cena": null
+  "Roma San Lorenzo|2026-12-11": {
+    "pranzo": true,
+    "cena": true,
+    "ultimo_pranzo": "16:45",
+    "ultimo_cena": "23:00"
   }
 }
