@@ -24,9 +24,9 @@
     "ultimo_cena": "23:30"
   },
   "Roma San Lorenzo|2026-12-16": {
-    "pranzo": true,
+    "pranzo": false,
     "cena": true,
-    "ultimo_pranzo": "16:45",
+    "ultimo_pranzo": null,
     "ultimo_cena": "23:00"
   }
 }
