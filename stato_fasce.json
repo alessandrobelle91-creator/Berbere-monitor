@@ -6,9 +6,9 @@
     "ultimo_cena": null
   },
   "Firenze Benci (Santa Croce)|2026-12-24": {
-    "pranzo": true,
+    "pranzo": false,
     "cena": true,
-    "ultimo_pranzo": "16:45",
+    "ultimo_pranzo": null,
     "ultimo_cena": "17:45"
   },
   "Firenze Manifattura Tabacchi|2026-12-24": {
@@ -24,9 +24,9 @@
     "ultimo_cena": null
   },
   "Roma San Lorenzo|2026-12-24": {
-    "pranzo": true,
+    "pranzo": false,
     "cena": true,
-    "ultimo_pranzo": "16:45",
+    "ultimo_pranzo": null,
     "ultimo_cena": "17:45"
   }
 }
